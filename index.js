@@ -13,7 +13,7 @@ let db = null;
 
 const limiter = rateLimit({
   windowMs: 60 * 1000,
-  max: 3,
+  max: 10,
   message: {
     success: false,
     message: "Too many requests, please try again later.",
